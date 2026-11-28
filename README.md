@@ -52,10 +52,10 @@ This redesign was built with the help of [Claude Code](https://claude.com/claude
 
 ```bash
 ./gradlew assembleFossDebug
-adb install app/build/outputs/apk/foss/debug/gallery-50-foss-debug.apk
+adb install app/build/outputs/apk/foss/debug/gallery-51-foss-debug.apk
 ```
 
-The debug build installs as `org.fossify.gallery.debug`, so it can sit next to the official Fossify Gallery.
+The app installs as `io.github.eduardozorzan.gallery` (debug: `io.github.eduardozorzan.gallery.debug`), so it can sit next to the official Fossify Gallery.
 
 ## Original project
 
