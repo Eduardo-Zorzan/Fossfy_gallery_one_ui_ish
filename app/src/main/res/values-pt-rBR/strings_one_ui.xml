@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="photos">Fotos</string>
+    <string name="albums">Álbuns</string>
+    <string name="menu">Menu</string>
+    <string name="all_albums">Todos os álbuns</string>
+    <string name="recents">Recentes</string>
+    <string name="trash">Lixeira</string>
+    <string name="hidden_folders_shortcut">Pastas ocultas</string>
+    <string name="more">Mais</string>
+    <string name="select_items">Selecionar itens</string>
+    <plurals name="items_selected">
+        <item quantity="one">%d selecionado</item>
+        <item quantity="many">%d selecionados</item>
+        <item quantity="other">%d selecionados</item>
+    </plurals>
+    <string name="scroll_to_top">Voltar ao topo</string>
+    <string name="open_item">Abrir</string>
+    <string name="details">Detalhes</string>
+    <string name="open_in_maps">Abrir no mapa</string>
+    <string name="show_map_in_details">Mostrar mapa nos detalhes</string>
+    <string name="show_map_in_details_summary">Baixa imagens de mapa dos servidores do OpenStreetMap para mostrar onde uma foto ou vídeo foi feito. Desligado: sem mapa e sem acesso à rede para localizações.</string>
+    <string name="map_data_attribution">© Colaboradores do OpenStreetMap</string>
+</resources>

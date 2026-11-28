@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One UI style host screen -->
+    <item name="host_header_expanded_ratio" format="float" type="dimen">0.35</item>
+    <dimen name="host_header_min_expanded_height">220dp</dimen>
+    <dimen name="host_big_title_size">40sp</dimen>
+    <dimen name="pill_bar_height">64dp</dimen>
+    <dimen name="pill_bar_radius">32dp</dimen>
+    <dimen name="pill_bar_margin_horizontal">24dp</dimen>
+    <dimen name="pill_bar_margin_bottom">12dp</dimen>
+    <dimen name="pill_bar_elevation">6dp</dimen>
+    <dimen name="pill_item_icon_size">24dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="panel_radius">28dp</dimen>
+    <dimen name="sheet_radius">24dp</dimen>
+    <dimen name="scroll_top_button_size">48dp</dimen>
+    <dimen name="album_card_gap">4dp</dimen>
+    <dimen name="album_card_shadow_height">96dp</dimen>
+</resources>

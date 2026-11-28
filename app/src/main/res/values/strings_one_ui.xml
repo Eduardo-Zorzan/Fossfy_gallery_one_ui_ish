@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One UI style main screen -->
+    <string name="photos">Photos</string>
+    <string name="albums">Albums</string>
+    <string name="menu">Menu</string>
+    <string name="all_albums">All albums</string>
+    <string name="recents">Recents</string>
+    <string name="trash">Trash</string>
+    <string name="hidden_folders_shortcut">Hidden folders</string>
+    <string name="more">More</string>
+    <string name="select_items">Select items</string>
+    <plurals name="items_selected">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="scroll_to_top">Scroll to top</string>
+    <string name="open_item">Open</string>
+
+    <!-- Viewer details sheet -->
+    <string name="details">Details</string>
+    <string name="open_in_maps">Open in maps</string>
+    <string name="show_map_in_details">Show map in details</string>
+    <string name="show_map_in_details_summary">Downloads map images from OpenStreetMap servers to show where a photo or video was taken. Off: no map, and no network requests for locations.</string>
+    <string name="map_data_attribution">© OpenStreetMap contributors</string>
+</resources>

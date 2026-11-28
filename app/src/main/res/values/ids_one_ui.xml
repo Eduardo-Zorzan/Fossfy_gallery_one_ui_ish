@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_photos" type="id" />
+    <item name="nav_albums" type="id" />
+    <item name="nav_menu" type="id" />
+    <item name="pill_action_share" type="id" />
+    <item name="pill_action_delete" type="id" />
+    <item name="pill_action_more" type="id" />
+    <item name="menu_videos" type="id" />
+    <item name="menu_favorites" type="id" />
+    <item name="menu_recents" type="id" />
+    <item name="menu_trash" type="id" />
+    <item name="menu_hidden_folders" type="id" />
+    <item name="menu_settings" type="id" />
+</resources>
