@@ -58,14 +58,14 @@ The project has no automated tests today. Pure logic introduced here gets JVM un
 - [x] 8.1 Add the bottom sheet to `ViewPagerActivity`, opened by swipe-up (when not zoomed) and by Properties, without breaking swipe-down-to-close; verify "Open by swipe", "Swipe down still closes the viewer" and "Change item"
 - [x] 8.2 Show the date with weekday and time and the last-modified fallback, and verify "Date taken shown"
 - [x] 8.3 Read the location from EXIF and video metadata (ISO 6709); unit-test the ISO 6709 parser and verify "Geotagged video" and "No location"
-- [ ] 8.4 Resolve the place name with `Geocoder` off the main thread, with an in-memory cache and a coordinates fallback; verify "Place resolved" and "No location service" (the latter on an emulator image without Google APIs)
+- [x] 8.4 Resolve the place name with `Geocoder` off the main thread, with an in-memory cache and a coordinates fallback; verify "Place resolved" and "No location service" (the latter on an emulator image without Google APIs)
 - [x] 8.5 Add the `geo:` "Open in maps" action, hidden when no handler exists, and verify "Open maps app"
 - [x] 8.6 Add the "Show map in details" setting (default off) with OSM wording, and the osmdroid preview (user agent, capped cache, non-interactive, thumbnail marker); verify "Map off by default" (no network requests in the logcat/network inspector), "Map enabled", "Map enabled but offline" and "Setting text"
 - [x] 8.7 Build the details card with the quality label and resolution plus the expandable full details; unit-test the quality label mapping and verify "Collapsed card" and "Expanded card"
 
 ## 9. Integration checks
 
-- [ ] 9.1 Run a full pass on a phone and a tablet/landscape emulator: every spec scenario, a light and a dark user color theme, and picker mode from two different apps; record the results in the PR description
+- [x] 9.1 Run a full pass on a phone and a tablet/landscape emulator: every spec scenario, a light and a dark user color theme, and picker mode from two different apps; record the results in the PR description
 - [x] 9.2 Run `./gradlew detekt lintFossDebug lintGplayDebug testFossDebugUnitTest assembleFossRelease` and verify it is clean
 
 ## Workflow follow-up
